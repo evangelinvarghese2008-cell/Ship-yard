@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="345" viewBox="0 0 460 345">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e6e1ff"/><stop offset="1" stop-color="#9886df"/></linearGradient>
+    <linearGradient id="speaker" x2="1"><stop stop-color="#303348"/><stop offset=".5" stop-color="#64647d"/><stop offset="1" stop-color="#272b40"/></linearGradient>
+  </defs>
+  <rect width="460" height="345" rx="26" fill="url(#bg)"/>
+  <circle cx="92" cy="83" r="36" fill="#fff" opacity=".25"/>
+  <ellipse cx="230" cy="274" rx="121" ry="22" fill="#55468d" opacity=".2"/>
+  <rect x="129" y="77" width="202" height="192" rx="62" fill="url(#speaker)" stroke="#282b3c" stroke-width="8"/>
+  <path d="M150 103v140m160-140v140" stroke="#9692ae" stroke-width="6" opacity=".55"/>
+  <circle cx="230" cy="173" r="61" fill="#393c52" stroke="#aaa5c8" stroke-width="5"/>
+  <circle cx="230" cy="173" r="43" fill="none" stroke="#77738f" stroke-width="4" stroke-dasharray="3 7"/>
+  <circle cx="230" cy="173" r="18" fill="#85809e"/>
+  <path d="M188 245h84" stroke="#b8b2d8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="198" cy="94" r="5" fill="#8de0c1"/>
+  <path d="M220 94h21" stroke="#aaa5c8" stroke-width="5" stroke-linecap="round"/>
+</svg>

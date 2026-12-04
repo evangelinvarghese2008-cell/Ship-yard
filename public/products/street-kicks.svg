@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="345" viewBox="0 0 460 345">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f8dce4"/><stop offset="1" stop-color="#da829a"/></linearGradient>
+    <linearGradient id="shoe" x2=".2" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f0d9df"/></linearGradient>
+  </defs>
+  <rect width="460" height="345" rx="26" fill="url(#bg)"/>
+  <circle cx="354" cy="84" r="49" fill="#fff" opacity=".24"/>
+  <path d="M65 225c43-5 75-25 102-65l28-41c8-11 24-13 34-3l47 43c22 20 47 32 77 38l35 7c17 3 28 18 24 35l-4 17H74c-18 0-25-20-9-31Z" fill="url(#shoe)" stroke="#563341" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m168 173 47 24 33-38m-59 50 42 21 34-38m-48-71 39 40" fill="none" stroke="#d97891" stroke-width="11" stroke-linecap="round"/>
+  <path d="M73 253h334" stroke="#563341" stroke-width="10" stroke-linecap="round"/>
+  <path d="M111 253h24m26 0h24m26 0h24m26 0h24m26 0h24m26 0h24" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M125 131c14-12 30-19 48-21" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+</svg>
