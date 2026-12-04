@@ -1,6 +1,14 @@
+import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import ReviewsSection from "../../components/ReviewsSection";
 import { getProduct, products } from "../../data/products";
+
+type ProductPageProps = {
+  params: Promise<{ id: string }>;
+};
 
 export function generateStaticParams() {
   return products.map((product) => ({
@@ -8,11 +16,36 @@ export function generateStaticParams() {
   }));
 }
 
-export default async function ProductPage({
+export async function generateMetadata({
   params,
 }: {
   params: Promise<{ id: string }>;
-}) {
+}): Promise<Metadata> {
+  const { id } = await params;
+  const product = getProduct(id);
+
+  if (!product) {
+    return { title: "Product not found | ShipYard" };
+  }
+
+  return {
+    title: `${product.name} | ShipYard`,
+    description: product.tagline,
+  };
+}
+
+export default function ProductPage({ params }: ProductPageProps) {
+  return (
+    <main className="container">
+      <Link href="/" className="back-link">← Back to catalog</Link>
+      <Suspense fallback={<p className="product-loading" role="status">Loading product…</p>}>
+        <ProductDetails params={params} />
+      </Suspense>
+    </main>
+  );
+}
+
+async function ProductDetails({ params }: ProductPageProps) {
   const { id } = await params;
 
   const product = getProduct(id);
@@ -22,12 +55,18 @@ export default async function ProductPage({
   }
 
   return (
-    <main className="container">
-      <Link href="/" className="back-link">← Back to catalog</Link>
-
+    <>
       <article className="detail">
-        <div className="detail-art" style={{ background: product.accent }}>
-          <span className="detail-emoji" aria-hidden="true">{product.emoji}</span>
+        <div className="detail-art">
+          <Image
+            src={product.image}
+            alt={product.name}
+            width={600}
+            height={450}
+            loading="eager"
+            className="detail-img"
+            sizes="(max-width: 700px) 100vw, 50vw"
+          />
         </div>
 
         <div className="detail-body">
@@ -45,6 +84,8 @@ export default async function ProductPage({
           </ul>
         </div>
       </article>
-    </main>
+
+      <ReviewsSection productName={product.name} />
+    </>
   );
 }
