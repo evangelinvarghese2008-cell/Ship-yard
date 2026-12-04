@@ -1,3 +1,5 @@
+const productImagePath = "/Ship-yard/products";
+
 export interface Product {
   id: string;
   name: string;
@@ -14,7 +16,7 @@ export const products: Product[] = [
   {
     id: "wave-runner",
     name: "Wave Runner",
-    image: "/products/wave-runner.svg",
+    image: `${productImagePath}/wave-runner.svg`,
     tagline: "Running shoes for everyday use",
     price: 129,
     category: "Sneakers",
@@ -27,7 +29,7 @@ export const products: Product[] = [
   {
     id: "pulse-buds",
     name: "Pulse Buds",
-    image: "/products/pulse-buds.svg",
+    image: `${productImagePath}/pulse-buds.svg`,
     tagline: "Wireless earbuds",
     price: 89,
     category: "Audio",
@@ -39,7 +41,7 @@ export const products: Product[] = [
   {
     id: "smart-watch",
     name: "Smart Watch",
-    image: "/products/smart-watch.svg",
+    image: `${productImagePath}/smart-watch.svg`,
     tagline: "Track your everyday activity",
     price: 199,
     category: "Wearables",
@@ -52,7 +54,7 @@ export const products: Product[] = [
   {
     id: "mini-drone",
     name: "Mini Drone",
-    image: "/products/mini-drone.svg",
+    image: `${productImagePath}/mini-drone.svg`,
     tagline: "Explore the world from above",
     price: 249,
     category: "Gadgets",
@@ -65,7 +67,7 @@ export const products: Product[] = [
   {
     id: "street-kicks",
     name: "Street Kicks",
-    image: "/products/street-kicks.svg",
+    image: `${productImagePath}/street-kicks.svg`,
     tagline: "Comfortable everyday sneakers",
     price: 109,
     category: "Sneakers",
@@ -78,7 +80,7 @@ export const products: Product[] = [
   {
     id: "boom-speaker",
     name: "Boom Speaker",
-    image: "/products/boom-speaker.svg",
+    image: `${productImagePath}/boom-speaker.svg`,
     tagline: "Portable wireless speaker",
     price: 79,
     category: "Audio",

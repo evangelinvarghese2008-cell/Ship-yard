@@ -156,6 +156,46 @@ body {
   border-radius: 18px;
 }
 
+.status {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 28px;
+  color: #4c5569;
+  background: white;
+  border: 1px solid #e7e9f0;
+  border-radius: 18px;
+  line-height: 1.6;
+}
+
+.status-title {
+  margin: 0;
+  color: #202638;
+  font-size: 1.5rem;
+}
+
+.status-copy {
+  margin: 0;
+}
+
+.status-button {
+  padding: 11px 16px;
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  background: #344c82;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.status-button:focus-visible {
+  outline: 3px solid #6c8cff;
+  outline-offset: 3px;
+}
+
 .detail {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
