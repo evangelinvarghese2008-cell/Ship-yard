@@ -4,7 +4,7 @@ import type { Product } from "../data/products";
 
 export default function ProductCard({ product }: { product: Product }) {
   return (
-    <Link href={`/products/${product.id}`} className="card">
+    <Link href={`/products/${product.id}`} className="card" prefetch={false}>
       <div className="card-art">
         <Image
           src={product.image}

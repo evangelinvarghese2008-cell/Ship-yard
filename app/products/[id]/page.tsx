@@ -63,7 +63,7 @@ async function ProductDetails({ params }: ProductPageProps) {
             alt={product.name}
             width={600}
             height={450}
-            loading="eager"
+            preload
             className="detail-img"
             sizes="(max-width: 700px) 100vw, 50vw"
           />
